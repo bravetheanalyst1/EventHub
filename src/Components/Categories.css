@@ -1,0 +1,57 @@
+.categories {
+  padding: 60px 40px;
+  text-align: center;
+  background-color: #ffffff;
+}
+
+.categories h2 {
+  font-size: 36px;
+  font-weight: 800;
+  color: #1a1a2e;
+  margin-bottom: 12px;
+}
+
+.categories p {
+  font-size: 16px;
+  color: #777;
+  margin-bottom: 48px;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.category-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 32px 16px;
+  border-radius: 12px;
+  border: 1px solid #ebebeb;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.category-card:hover {
+  border-color: #6c63ff;
+  box-shadow: 0 4px 16px rgba(108, 99, 255, 0.12);
+  transform: translateY(-4px);
+}
+
+.category-icon {
+  font-size: 36px;
+}
+
+.category-label {
+  font-size: 15px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+.category-icon svg {
+  color: #6c63ff;
+}
